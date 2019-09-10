@@ -6,4 +6,4 @@
   - the kabanero `namespace(s)` in the `namespaces` field
   
 
- @tim.kaczynski is this one single CRD for the Kab operator?
+ @tim.kaczynski is this only one single CRD for the Kab operator to get updated?
