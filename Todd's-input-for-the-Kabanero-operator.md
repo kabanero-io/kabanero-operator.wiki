@@ -2,7 +2,7 @@
 * In `kabanero crd` specify:
   - git `group or organization` in the `organization` field
   - git `team name(s)` in the `teams` field
-  - the `api github url` in the `apiurl` field . (is this still needed, since it's already specified on above collections URL)
+  - the `api github url` in the `apiurl` field . (is this still needed? since it's already specified on above collections URL)
   - the kabanero `namespace(s)` in the `namespaces` field
   
 
